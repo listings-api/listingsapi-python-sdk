@@ -25,6 +25,8 @@ for location in client.locations.list(first=10):
 
 Full API reference and guides: [docs.listingsapi.com](https://docs.listingsapi.com)
 
+See [the Listings API plugin on Grok Build](https://grok-build.directory/plugins/listings-api).
+
 ## Contents
 
 - [Installation](#installation)
